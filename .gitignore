@@ -1,0 +1,16 @@
+# Input PDFs and generated output — not published
+papers/
+output/
+.ocr_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Local tooling
+.claude/settings.local.json
